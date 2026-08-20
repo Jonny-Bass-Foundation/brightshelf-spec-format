@@ -1,0 +1,137 @@
+===========================================================================
+007 -- AUTHORING AND AUDIT GATES
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Scope
+===========================================================================
+
+0.1 This document defines the gates every new document and every
+amendment passes before ratification. It implements F10. The gates exist
+because the failure mode of specification is not sloppiness but
+confidence: an author cannot see the defects whose absence they assumed
+while writing, and every gate below corresponds to a defect class that
+has survived an author's own review.
+
+===========================================================================
+1. The audit relationship
+===========================================================================
+
+1.1 Every document is audited by a reviewer who did not write it. The
+author's own checks are required preparation and are never the gate.
+
+1.2 The auditor's verdict is binding at the gate: a blocked document does
+not merge until the blocking findings are resolved or overruled by the
+ratifying authority. Blocking is not failure; a finding count that falls
+across successive audits is the process working.
+
+1.3 The auditor verifies claims from the artifact, never from the
+author's report of it. Counts are recomputed, references are resolved,
+and diffs are read from the repository -- an author's summary of their
+own change is a claim like any other.
+
+===========================================================================
+2. Structural gates
+===========================================================================
+
+2.1 Reference resolution. Every citation resolves: cited documents exist,
+cited sections exist, cited appendices exist. A reserved number is cited
+only as reserved (002 sec 5.3).
+
+2.2 Structure conformance. The file, header, Status line, section
+numbering, and classification labels conform to 002.
+
+2.3 Registry consistency. The numbering registry (004 sec 2) reflects the
+change: additions are registered, retirements close their citations.
+
+===========================================================================
+3. Semantic gates
+===========================================================================
+
+3.1 Promise delivery. A section that exists must deliver what other text
+promises of it. "Schemas are specified in 4.3" fails when 4.3 says they
+are not specified -- the reference is structurally valid and semantically
+dangling. Both directions are checked: every promise has a deliverer, and
+every stated limit is not contradicted by a promise elsewhere.
+
+3.2 Per-item reconciliation. Every count, total, and enumeration is
+reconciled item by item against its authoritative source -- the route
+tree, the file listing, the defined set -- never by totals alone. Two
+errors can cancel arithmetically; a correct sum proves nothing about its
+parts.
+
+3.3 Injectivity of interfaces. For every interface contract: where the
+specification requires a component to produce different effects for two
+legal cases, the observable the specification permits that component must
+distinguish those cases. Two legal intentions with one observable and two
+required effects is a collision, and a collision means the contract is
+unimplementable as written.
+
+3.4 Decidable procedures. Where a document defines an ordered decision
+procedure, each predicate has one truth value for a given observable
+state. An ordered tree with an ambiguous first predicate is not
+deterministic, whatever its structure. Scope predicates classify by
+requested effect, never by surface form.
+
+3.5 Example consistency. Examples are audited as teaching. An example
+that reaches the right answer by a reading the rule forbids trains the
+forbidden reading, and fails the gate even though its answer is correct.
+
+3.6 Coverage of jurisdiction. A procedure's claimed scope matches its
+actual coverage: every input in scope reaches exactly one outcome, and
+inputs outside scope are excluded explicitly rather than falling through
+to an outcome whose own preconditions they fail.
+
+===========================================================================
+4. Conformance gates
+===========================================================================
+
+4.1 Suite alignment. The document's conformance definition names every
+suite its own text makes mandatory, and no suite asserts a value the
+determining text leaves open (005 sec 3).
+
+4.2 Limit honesty. Stated limits, the purpose section, and the
+conformance definition agree about what the document does and does not
+determine (005 sec 2).
+
+4.3 Window dating. Every compatibility window carries its end as a date
+or named release (F8, 004 sec 4.3).
+
+===========================================================================
+5. Disclosure gates
+===========================================================================
+
+5.1 Where a document distinguishes privileged from unprivileged
+consumers, every field of every construct is classified against the
+boundary, and the boundary test is functional: a consumer receives what
+its own work requires and nothing else. Holding information is never, by
+itself, permission to disclose it.
+
+5.2 Negative assertions. For every disclosure rule the suites include a
+negative check -- an assertion that the withheld field is absent from
+what the unprivileged consumer receives. A positive check proves the
+privileged path works; only the negative check proves the boundary
+holds.
+
+===========================================================================
+6. Audit reporting
+===========================================================================
+
+6.1 Findings are reported with the evidence to re-verify them by hand:
+the cited text, the location, the conflicting text or recomputed count,
+and -- for every finding -- the strongest argument that it is NOT a
+defect. A finding delivered without its best counterargument is
+incomplete.
+
+6.2 A blocked audit changes nothing itself. The auditor reports; the
+author or the ratifying authority acts. An auditor who repairs what they
+audit has become a second author and the document has lost its
+independent gate.
+
+6.3 A clean audit reports what it covered and what it could not check,
+per 005 sec 5. "Passed" with silent gaps is the defect this entire
+document exists to prevent.

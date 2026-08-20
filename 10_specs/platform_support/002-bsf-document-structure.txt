@@ -1,0 +1,134 @@
+===========================================================================
+002 -- DOCUMENT STRUCTURE
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Scope
+===========================================================================
+
+0.1 This document defines the physical form of a BSF specification: its
+file, its header, its sections, and its typography. It implements F1 and
+F2. What may be SAID in a document is 006; how it is AUDITED is 007.
+
+===========================================================================
+1. Files
+===========================================================================
+
+1.1 A specification is one plain-text file, UTF-8 encoded. Characters
+outside printable ASCII SHOULD be avoided; where one is needed it MUST be
+one the document's own text explains.
+
+1.2 The filename is:
+
+  NNN-<scope>-<kebab-case-title>.txt
+
+where NNN is the three-digit document number (004 sec 2) and <scope> is a
+short lowercase corpus tag. Documents that adopting corpora are expected to
+copy directly use the scope "shared".
+
+1.3 Lines SHOULD NOT exceed 80 columns. Tables, diagrams, JSON shapes, and
+code examples are rendered in plain text within the file; no requirement
+may live only in an external image or binary.
+
+1.4 Em dashes are written as "--".
+
+1.5 Specifications are .txt files, without exception. A specification
+written in a markup source format -- Markdown, HTML, or any format whose
+faithful reading requires rendering -- is non-conforming, whatever its
+content. The .txt file is the authoritative form (F1); renderings derived
+from it are conveniences.
+
+1.6 The rule in 1.5 governs specification documents, not the repository
+around them. A repository hosting a BSF corpus keeps its community and
+platform documents -- front page, contribution guide, notices, templates
+-- in the conventions of its host, including Markdown where that is the
+host's convention. Two constraints bind those files:
+
+  - no normative content lives only in them: a community document may
+    summarize, point, and welcome, and the specifications remain the sole
+    normative source; and
+  - where a community document and a specification disagree, the
+    specification governs, and the disagreement is a defect in the
+    community document.
+
+===========================================================================
+2. The header block
+===========================================================================
+
+2.1 Every document begins with exactly this shape:
+
+  ===========================================================================
+  NNN -- TITLE IN CAPITALS
+  <corpus name>
+  ===========================================================================
+
+  Status: <status line>
+  Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (<ref>)
+
+2.2 The Status line is REQUIRED and carries exactly one of:
+
+  Ratified: <date or named release>
+  Draft <n> -- pending ratification
+  Retired: <date> -- <one-line disposition>
+
+A reader MUST be able to distinguish a governing document from a draft by
+its header alone. A corpus in which ratification state is knowable only
+from conversation or memory is non-conforming.
+
+2.3 The Normative-language line names the keywords in force and cites the
+document that defines them.
+
+2.4 Nothing else appears in the header. Authors, dates of editing, change
+summaries, and review notes are excluded by F6; provenance lives in
+repository history.
+
+===========================================================================
+3. Sections
+===========================================================================
+
+3.1 Sections are numbered N, subsections N.M, and where needed N.M.K.
+Numbering starts at 0 where the document opens with scope or purpose, and
+at 1 otherwise. Numbers are never reused within a document and never skip,
+except that a subsection MAY be inserted between existing ones using the
+next unused number at its level.
+
+3.2 Section titles state contents, not conclusions.
+
+3.3 Every requirement lives in a numbered section, so that F2 citation --
+"<NNN> sec <N.M>" -- reaches it. A requirement in an unnumbered preamble
+is a defect.
+
+3.4 Appendices are lettered A, B, C and follow the numbered sections. An
+appendix is normative unless its own first line says it is illustrative.
+A document MUST NOT cite an appendix it does not contain (F5).
+
+===========================================================================
+4. Classification labels
+===========================================================================
+
+4.1 Where a document defines members of a classified set -- events by
+class, records by kind, channels by trust -- each member states its class
+where the member is defined, on its own labeled line, and every member of
+the set carries a label. A set with one unlabeled member has no closed
+world (F7), because a reader cannot tell whether the label was omitted or
+the member is unclassified.
+
+===========================================================================
+5. Cross-references
+===========================================================================
+
+5.1 A reference to another document uses its number: "004", or with a
+section, "004 sec 2.1". A reference within a document uses the bare
+section number.
+
+5.2 Every reference MUST resolve to an existing target that supplies what
+the citing text says it supplies. Both halves are audited (007 secs 2
+and 3).
+
+5.3 A reserved number (004 sec 2) MAY be cited only as reserved -- to say
+that content is planned to live there -- and MUST NOT be cited as if its
+content existed.

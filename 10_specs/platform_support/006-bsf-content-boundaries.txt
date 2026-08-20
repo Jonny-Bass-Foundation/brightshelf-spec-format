@@ -1,0 +1,96 @@
+===========================================================================
+006 -- CONTENT BOUNDARIES
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Scope
+===========================================================================
+
+0.1 This document decides what belongs in a specification and what does
+not. It implements F6. The test for every sentence is one question: does
+this state what the product IS?
+
+===========================================================================
+1. The boundary
+===========================================================================
+
+1.1 A specification describes the product: its behaviour, its contracts,
+its invariants, its vocabulary, and its stated limits. Anything that
+describes the TEAM, the WORK, or the PAST is outside the boundary.
+
+1.2 Excluded content classes. None of the following appears in a
+specification or anywhere in a specification repository:
+
+  - work status: TODO, FIXME, pending, in progress, not yet implemented,
+    MVP, roadmap, milestone, changelog narration inside a document
+  - process: review state, approval trails, handoff notes, coordination
+    text, task lists, "next steps"
+  - people: names of employees, contractors, reviewers, or authors, and
+    any assignment of work to anyone
+  - history: how a rule evolved, what it replaced, why it changed --
+    narrated in the body of a document
+  - correspondence: letters, chat records, and review dialogue
+
+1.3 Office, not person. Where authority must be named, the document names
+the office -- "the ratifying authority", "the President of the
+Foundation" -- never the person holding it. Product roles defined by the
+product (an owner, an administrator) are product vocabulary and are not
+affected by this rule.
+
+1.4 Rules are attributed to documents, not to people. "Per 004 sec 4" is
+citable; "as decided by <person>" is not, and inventing a rule and
+attributing it to an authority who never made it is the worst form of
+this defect.
+
+===========================================================================
+2. Permitted apparent exceptions
+===========================================================================
+
+2.1 The Status line. A document's own ratification state appears in its
+header (002 sec 2.2), because what a document currently binds is part of
+what the document is. This is the only status a document carries.
+
+2.2 Stated limits. "Not specified at this revision" is a statement about
+the product's specification surface, not about work (005 sec 2). Writing
+it is required honesty; writing "we will specify this next sprint" is
+excluded process.
+
+2.3 Compatibility windows. A dated window (F8) is normative product
+content: it states what conforms today and what conforms after the date.
+
+2.4 Designated collections. A repository MAY designate a clearly bounded
+collection as product content that would otherwise resemble
+correspondence -- a published editorial body of work, for example. The
+designation is explicit, in the collection's own top-level document, and
+carries its licensing. Absent a designation, the exclusion rules govern.
+
+===========================================================================
+3. Repository scope
+===========================================================================
+
+3.1 The boundary applies to the whole repository, not only to files
+ending in .txt: media trees, manifests, generated views, and tests.
+Working artifacts of production -- candidates, rejected takes, source
+material for compositing, review sheets, verification composites --
+are not product and do not ship in product trees. A repository MAY keep
+them in a clearly separated working area that its packaging and its
+generated views exclude.
+
+3.2 Generated views of the repository (inventories, indexes, rendered
+pages) present product content only. A view that mixes working artifacts
+into product makes the product look broken at exactly the moment someone
+finally looks.
+
+===========================================================================
+4. Provenance
+===========================================================================
+
+4.1 Repository history is the sole carrier of provenance: who changed
+what, when, and in what sequence. It is deliberately rich, and it is
+deliberately not in the documents. A reader needing history reads
+history; a reader needing the product reads the specification; neither
+should have to read the other.

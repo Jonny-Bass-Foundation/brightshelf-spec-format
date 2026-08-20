@@ -1,0 +1,21 @@
+{
+  "collection": "Brightshelf Spec Format brand assets",
+  "character": "Colonel Brightshelf",
+  "terms": "See ../TRADEMARKS.md and ../NOTICE.md",
+  "assets": [
+    {
+      "file": "colonel-brightshelf-hero.png",
+      "sha256": "657b6fef74a2e8592e7b45d91e81c335aa67873ebc286f2b77e3c3dab7dc2fac",
+      "bytes": 1564949,
+      "source": "brightshelf-canon characters/colonel-brightshelf/media/colonel-brightshelf-hero.png",
+      "byte_identical_to_canon": true
+    },
+    {
+      "file": "colonel-brightshelf-headshot.png",
+      "sha256": "f471ce5d3e27c522079456eecd1ed5589244e504ec883a53302c242883ae22a8",
+      "bytes": 1175451,
+      "source": "brightshelf-canon characters/colonel-brightshelf/media/colonel-brightshelf-headshot.png",
+      "byte_identical_to_canon": true
+    }
+  ]
+}

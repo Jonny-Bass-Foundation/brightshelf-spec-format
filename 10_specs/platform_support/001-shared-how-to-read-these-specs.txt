@@ -1,0 +1,48 @@
+===========================================================================
+001 -- HOW TO READ THESE SPECS
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+1. Reading order
+===========================================================================
+
+1. Read 000 first. It defines purpose, authority, and the constitutional
+   invariants F1 through F10 that every other rule must satisfy.
+2. Read 003 before relying on any requirement, because the force of every
+   requirement comes from its keywords.
+3. Read 002 before writing or editing any document.
+4. Read 004 before assigning, retiring, or citing a document number, and
+   before proposing any amendment.
+5. Read 005 to understand what a specification in this format is FOR: what
+   "determining" means and how sufficiency is proven.
+6. Read 006 before deciding whether any sentence belongs in a
+   specification at all.
+7. Read 007 before submitting or reviewing a document. Its gates decide
+   what merges.
+
+===========================================================================
+2. Normative terms
+===========================================================================
+
+  MUST means required for conformance.
+  MUST NOT means prohibited without a ratified amendment.
+  SHOULD means the normal conforming form; a departure requires a
+    documented reason and a compensating control.
+  SHOULD NOT means the departure form; following it requires the same.
+  MAY means permitted and never required.
+
+The complete definitions, including where keywords bind and where they do
+not, are in 003. Where this summary and 003 differ, 003 governs.
+
+===========================================================================
+3. Greenfield note
+===========================================================================
+
+These documents are written as current state. They do not narrate their own
+history, and nothing in them records how a rule came to be. A reader who
+needs provenance consults the repository history, which is the only place
+provenance lives (006 sec 4).

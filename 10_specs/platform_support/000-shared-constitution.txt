@@ -1,0 +1,125 @@
+===========================================================================
+000 -- SHARED CONSTITUTION
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Purpose and authority
+===========================================================================
+
+0.1 The Brightshelf Spec Format (BSF) is a method for writing specifications
+that are sufficient to build from. A corpus written in BSF is intended to
+determine an implementation: an independent builder, given only the corpus
+and its conformance suites, can produce a system that agrees observably with
+any other conforming system.
+
+0.2 This corpus defines BSF, and is itself written in BSF. Every document
+here MUST satisfy every rule it states. A rule this corpus cannot follow is
+a defect in the rule.
+
+0.3 Authority. A BSF corpus names one ratifying authority: the office that
+rules a document ratified. Documents state the office, never the person who
+holds it. For this corpus the ratifying authority is the President of the
+Jonny Bass Foundation.
+
+0.4 A document is normative only when its Status line says it is ratified
+(002 sec 2). A draft binds no one.
+
+===========================================================================
+1. Constitutional invariants
+===========================================================================
+
+These invariants bind every document in a BSF corpus. A subordinate rule
+that conflicts with an invariant is void. Amending an invariant is a
+constitutional amendment (004 sec 4).
+
+F1. Plain-text primacy
+  The authoritative form of every specification is plain text. Rendered or
+  derived presentations MAY exist; where any derived form disagrees with
+  the text, the text governs.
+
+F2. Numbered addressability
+  Every requirement is citable by document number and section number. A
+  requirement that cannot be cited cannot be audited, implemented, or
+  disputed with precision.
+
+F3. Defined normative keywords
+  MUST, MUST NOT, SHOULD, SHOULD NOT, and MAY are defined terms (003).
+  They carry their defined meanings everywhere they appear in capitals and
+  carry no normative force anywhere else.
+
+F4. Constitutional layering
+  A corpus has exactly one constitution. Every other document is
+  subordinate to it, and states what it is subordinate to. Conflicts
+  resolve upward: the constitution wins over a specification, and a
+  specification wins over its companion material.
+
+F5. Honest boundaries
+  A document MAY declare that something is not specified. A document MUST
+  NOT cite a section, appendix, or document that does not exist, and MUST
+  NOT promise content at a destination that does not deliver it. A stated
+  limit is honesty; a dangling reference is a trap.
+
+F6. Product-only content
+  A specification states what the product IS. Status of work, plans,
+  process, history, and the names of people do not appear in it (006).
+  The one exception is the document's own Status line, because a
+  document's ratification state is part of what the document is.
+
+F7. Closed world for defined behaviour
+  Where a document defines a set of states, transitions, events, or
+  values, the set is exhaustive: what is not listed is rejected, not
+  improvised. Extension happens by amendment, never by silence.
+
+F8. Single normative shape
+  At any time there is exactly one conforming form for any construct a
+  specification defines. A legacy form MAY be tolerated only inside a
+  compatibility window that names its end as a date or a named release.
+  A window without an end is a second normative shape, and is forbidden.
+
+F9. Conformance decides
+  Whether a specification is sufficient is an experimental result, not an
+  author's assertion. Sufficiency is established by an independent
+  implementation passing the conformance suites (005), and by nothing
+  else.
+
+F10. Independent audit
+  No document enters a ratified corpus on its author's verification alone.
+  Every document passes the audit gates of 007, applied by a reviewer who
+  did not write it. An author's self-check is necessary and is never
+  sufficient.
+
+===========================================================================
+2. The corpus
+===========================================================================
+
+2.1 This corpus consists of:
+
+  000  this constitution
+  001  the reading guide
+  002  document structure
+  003  normative language
+  004  numbering, precedence, and amendment
+  005  determining specifications and conformance
+  006  content boundaries
+  007  authoring and audit gates
+
+2.2 No other numbers are assigned. 004's registry (004 sec 2) is the sole
+authority for the status of every number.
+
+===========================================================================
+3. Adoption by other corpora
+===========================================================================
+
+3.1 A corpus adopts BSF by declaring, in its own constitution or reading
+guide, that its documents are written in the Brightshelf Spec Format, and
+by naming its ratifying authority.
+
+3.2 An adopting corpus inherits F1 through F10. It MAY add invariants of
+its own; it MUST NOT weaken these.
+
+3.3 An adopting corpus assigns its own document numbers. BSF numbers do not
+reserve numbers in an adopting corpus.

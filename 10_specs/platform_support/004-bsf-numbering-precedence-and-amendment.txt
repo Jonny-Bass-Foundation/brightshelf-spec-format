@@ -1,0 +1,113 @@
+===========================================================================
+004 -- NUMBERING, PRECEDENCE, AND AMENDMENT
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Scope
+===========================================================================
+
+0.1 This document governs the life of documents: how numbers are assigned
+and retired, which document wins a conflict, and how anything ratified is
+changed. It implements F4, F5, and F8 at corpus scale.
+
+===========================================================================
+1. Document numbers
+===========================================================================
+
+1.1 A document number is a three-digit identifier, unique within its
+corpus, assigned once and never reused. A number is an address, not a
+rank: nothing about priority follows from numeric order.
+
+1.2 Every number a corpus has ever assigned is in exactly one state:
+
+  ACTIVE    a document exists under this number
+  RESERVED  the number is set aside for a named, not-yet-written document
+  RETIRED   the number was assigned or reserved and is permanently closed
+
+1.3 A RESERVED number names what it is reserved FOR. Reserving a number is
+not writing a document, and no text may cite a reserved number for
+content (002 sec 5.3). A reservation without a named purpose is not a
+reservation; it is a gap.
+
+1.4 A RETIRED number is closed forever. Retirement deletes every citation
+to the number from active documents; a citation is never left standing to
+be "filled later". Where retired content had a surviving obligation, that
+obligation moves into an active document before retirement completes.
+
+===========================================================================
+2. The registry
+===========================================================================
+
+2.1 The reading guide (001) or a registry section names the state of every
+number the corpus has ever used. For THIS corpus the registry is:
+
+  000  ACTIVE   shared constitution
+  001  ACTIVE   reading guide
+  002  ACTIVE   document structure
+  003  ACTIVE   normative language
+  004  ACTIVE   this document
+  005  ACTIVE   determining specifications and conformance
+  006  ACTIVE   content boundaries
+  007  ACTIVE   authoring and audit gates
+
+No number is reserved and none is retired.
+
+2.2 An absent number MUST be distinguishable from a lost document. The
+registry is what makes a gap in the sequence a fact rather than a mystery.
+
+===========================================================================
+3. Precedence
+===========================================================================
+
+3.1 Within a corpus, conflicts resolve in this order:
+
+  1. the constitution (000-class document)
+  2. ratified specifications
+  3. companion material: appendices marked illustrative, reference
+     renders, examples, and non-normative documents
+
+3.2 Between two ratified specifications, the document that owns the
+subject governs it. Each document states its own scope and its non-goals;
+a document speaking outside its scope defers to the owner. Where
+ownership is genuinely unclear, that is a defect to amend, not a
+precedence puzzle to argue.
+
+3.3 A corpus that adopts BSF and also maintains its own product corpus
+states which set wins where they touch. Absent a statement, the product
+corpus governs the product and BSF governs the documents.
+
+===========================================================================
+4. Amendment
+===========================================================================
+
+4.1 Any change to a ratified document is an amendment. An amendment
+passes the audit gates (007), is ruled by the ratifying authority, and
+updates the document's Status line. There is no lesser path; "editorial"
+changes take the same road, because the difference between editorial and
+substantive is exactly what the audit decides.
+
+4.2 Amending a constitutional invariant is a constitutional amendment and
+MUST be ruled expressly -- never inferred from ratification of a
+subordinate document that happens to conflict.
+
+4.3 An amendment that removes or replaces a construct in use defines a
+compatibility window per F8: the tolerated legacy form, the sole
+conforming form, and the end of the window as a date or named release.
+The window end is part of the amendment's normative text.
+
+4.4 A specification is wrong before an implementation only when the
+specification fails on the merits. That the code disagrees with the text
+is a finding, not a verdict: the ruling decides which one is defective,
+and "make the spec match the code" is never the default.
+
+===========================================================================
+5. Ratification record
+===========================================================================
+
+5.1 Ratification is recorded in two places, and only these: the
+document's own Status line, and the corpus history. A ratification that
+exists only in correspondence or memory does not exist (F6, 002 sec 2.2).

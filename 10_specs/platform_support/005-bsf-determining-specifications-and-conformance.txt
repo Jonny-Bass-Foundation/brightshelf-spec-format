@@ -1,0 +1,129 @@
+===========================================================================
+005 -- DETERMINING SPECIFICATIONS AND CONFORMANCE
+Brightshelf Spec Format
+===========================================================================
+
+Status: Draft 1 -- pending ratification
+Normative language: MUST, MUST NOT, SHOULD, SHOULD NOT, MAY (003)
+
+===========================================================================
+0. Scope
+===========================================================================
+
+0.1 This document defines what a BSF specification is for. It implements
+F5 and F9: what "determining" means, how a document tells the truth about
+how determining it currently is, and how sufficiency is proven rather than
+asserted.
+
+===========================================================================
+1. Determining specifications
+===========================================================================
+
+1.1 A specification is DETERMINING for a subject when an independent
+implementer, given only the specification set and its conformance suites
+-- with the reference implementation withheld -- can build an
+implementation that agrees observably with any other conforming one.
+
+1.2 Determining is a property of observable behaviour, not internals. Two
+conforming implementations may differ in every private detail. Matching
+the reference implementation's internals is not required and is not
+evidence of conformance.
+
+1.3 Not every ratified document is determining, and no document may
+pretend to be more determining than it is. See section 2.
+
+===========================================================================
+2. Stated limits
+===========================================================================
+
+2.1 A document that does not yet determine part of its subject states the
+limit in its own text, at the place a reader would otherwise assume
+coverage:
+
+  - it names what is NOT SPECIFIED at this revision;
+  - it states the consequence plainly -- what a rebuilder cannot derive
+    from this document alone; and
+  - its purpose section does not claim agreement the body cannot deliver.
+
+2.2 The honest summary formula for a partially determining document is:
+necessary but not sufficient. A document claiming two implementations
+"will agree on observable behaviour" while withholding the contracts that
+observable behaviour depends on is lying in its first section, and fails
+audit.
+
+2.3 Where a document withholds a value an implementation still needs, it
+requires the implementation to DECLARE its choice, document it, and test
+it. Declared choices establish self-consistency, never agreement between
+implementations (see 3.4).
+
+2.4 A stated limit is not a citation. Text may say "the storage schema is
+not specified here"; it may not say "the storage schema is specified in
+Appendix A" when there is no Appendix A (F5).
+
+===========================================================================
+3. Conformance suites
+===========================================================================
+
+3.1 Every determining claim is backed by a conformance suite: executable
+checks derived from the specification text, publishable alongside it, and
+runnable by an implementer without access to the reference
+implementation.
+
+3.2 A suite asserts only what the determining text fixes. A suite that
+requires a value the specification leaves open is testing the reference
+implementation's choices and calling the result agreement; that is a
+category error and fails audit.
+
+3.3 Where a document requires implementation-declared choices (2.3), it
+requires a second suite class: implementation-declared suites, in which
+each implementation publishes and tests what it chose.
+
+3.4 The two suite classes prove different things, and the document says
+so: passing the derived suites establishes conformance with the
+specification; passing the declared suites establishes that an
+implementation is self-consistent and honest about its choices. Two
+conforming implementations may differ in every declared particular.
+
+3.5 A document's conformance definition names both classes where both
+exist. An implementation is conforming only when it passes every suite
+the definition names -- a suite that is mandatory in its own text and
+absent from the conformance definition is a contradiction, and fails
+audit.
+
+===========================================================================
+4. Proving sufficiency
+===========================================================================
+
+4.1 Sufficiency is established by two different tests, and a corpus that
+claims it names which of them has been run:
+
+  REPRODUCTION  build and operate the system from the complete published
+                corpus, source included. This proves the corpus is
+                complete as an artifact: nothing needed is missing or
+                unstated.
+
+  REIMPLEMENTATION  build the system from the specifications and
+                conformance suites with the implementation source
+                withheld. This proves the specifications determine the
+                system.
+
+4.2 The two tests fail differently and neither substitutes for the other.
+Reproduction fails first at environment and build gaps; reimplementation
+fails first where behaviour lives only in the withheld source.
+
+4.3 Every divergence an independent builder hits is a specification
+defect until ruled otherwise: it is logged against a document, ruled, and
+amended before the claim of sufficiency is repeated.
+
+4.4 Stating a limit honestly does not discharge the owed test. A corpus
+that says "necessary but not sufficient" still owes the reimplementation
+test; eloquence about the gap is not closure of it.
+
+===========================================================================
+5. No silent caps
+===========================================================================
+
+5.1 Where a suite, an audit, or a measurement bounds its own coverage --
+samples, skips, times out, or tests one platform of several -- the bound
+is stated in its output. A result that covered part and reports as if it
+covered all is a false result, whatever its pass rate.
