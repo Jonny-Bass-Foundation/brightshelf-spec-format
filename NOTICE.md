@@ -5,7 +5,7 @@ Brightshelf Spec Format specification corpus.
 Copyright (c) 2023–2026 Business Handyman, LLC, Jonny Bass Foundation, and
 Josef Strand Foundation.
 
-Licensed under the Hummingbird License v1.4 (U.S. Edition). See
+Licensed under the Hummingbird License v1.6 (U.S. Edition). See
 [LICENSE](LICENSE).
 
 ## Included creative material

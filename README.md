@@ -77,6 +77,9 @@ terms; see [brand/README.md](brand/README.md) and
 
 ## License
 
-Licensed under the Hummingbird License v1.4 — free use for qualified U.S.
-501(c)(3) educational organizations; commercial use requires a separate paid
-license. See [LICENSE](LICENSE) and [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md).
+Licensed under the Hummingbird License v1.6 — free for individuals' personal
+use and for educational organizations' noncommercial use; 501(c)(3)
+organizations may use it commercially where the use directly benefits an
+educational organization or an accredited teacher; other commercial use gets
+a one-time 30-day evaluation and then requires a separate paid license. See
+[LICENSE](LICENSE) and [LICENSE-SUMMARY.md](LICENSE-SUMMARY.md).
